@@ -1,0 +1,28 @@
+use_default_settings:
+  engines:
+    remove:
+      - duckduckgo
+      - startpage
+
+server:
+  secret_key: "b8f4a2e7c1d9f3a5e6b0c8d2a4f7e1b3c5d9a0e2f6b4c8d0a3e7f1b5c9d2a6"
+  port: 8080
+  bind_address: "0.0.0.0"
+
+search:
+  formats:
+    - html
+    - json
+
+engines:
+  - name: google
+    disabled: false
+  - name: bing
+    disabled: false
+  - name: brave
+    disabled: false
+  - name: wikipedia
+    disabled: false
+
+valkey:
+  url: redis://redis.railway.internal:6379/0
